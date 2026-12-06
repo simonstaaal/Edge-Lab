@@ -36,8 +36,9 @@ pico_sdk_init()
 # Add executable. Default name is the project name, version 0.1
 
 add_executable(01-imu-driver main.cpp
-    i2c.hpp
-    mpu6050.hpp )
+    main.cpp
+    i2c_bus.cpp
+    mpu6050.cpp )
 
 pico_set_program_name(01-imu-driver "01-imu-driver")
 pico_set_program_version(01-imu-driver "0.1")
